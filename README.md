@@ -1,12 +1,13 @@
 # Boomerang
-A split, wireless, low profile keyboard. Inspired by the [Corne](https://github.com/foostan/crkbd) and [Caldera](https://github.com/christianselig/caldera-keyboard).
+A split, wireless, low profile keyboard. Inspired by the [Corne](https://github.com/foostan/crkbd), [Caldera](https://github.com/christianselig/caldera-keyboard) and [FlatFootFox](https://flatfootfox.com/ergogen-part1-units-points/).
 
-**ATENTION** SOME FILES ARE STILL MISSING OR STILL NEED TO BE UPDATED. DON'T ATTEMPT THIS YET.
+**ATENTION** SOME FILES ARE STILL MISSING OR STILL NEED TO BE UPDATED. DON'T BUILD THIS KEYBOARD.
 
-Temporary image of the outline
-![temporary image](/readme/outline.png)
+I'll update and improve this when I have some more time :)
 
-## Tutorial
+Missing some final touches but here it is:
+![Photo of the keyboard](/readme/keyboard.jpg)
+
 ### Material list
 Besides the soldering equipment, you will need:
 
@@ -22,6 +23,3 @@ Besides the soldering equipment, you will need:
 - On / Off switch (SS-12D00) x2
 - Reset button x2
 - Rubber bumpers x8
-
-
-### Steps
